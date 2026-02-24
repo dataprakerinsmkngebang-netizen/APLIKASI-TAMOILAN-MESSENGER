@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id"> 
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messenger -Ika Winanti</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="styles.css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body> 
+    <!-- Container Utama -->
+     <div class="messenger-container">
+
+        <!-- Sidebar Daftar Chat -->
+         <aside class="chat-list">
+            <!-- Header Sidebar -->
+             <div class="sidebar-header">
+                <h2>Chats</h2>
+                <div class="header-icons"> 
+                    <button><i class="fas fa-ellipsis-h"></i></button>
+                    </div>
+                </div>
+
+                <!-- Search Bar -->
+                 <div class="search-box"> 
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Cari pesan...">
+                </div>
+
+                <!-- Daftar Chat -->
+                 <div class="chat-items"> 
+                    <div class="chat-items active">
+                        <div class="avatar">
+                            <img src="https://img.icons8.com/color/96/000000/user-female.png" alt="Ika">
+                            <span class="online-dot"></span>
+                        </div>
+                        <div class="chat-info"> 
+                            <div class="chat-name">Ika Winanti</div>
+                            <div class="chat-preview">Wah semangat ya! Kalau ada yang bingung bisa tanya-tanya </div>
+                        </div>
+                        <div class="chat-time">09.41</div>
+                    </div>
+
+                    <div class="chat-item">
+                        <div class="avatar">
+                            <img src="https://img.icons8.com/color/96/000000/user.png" alt="Budi">
+                        </div>
+                        <div class="chat-info"> 
+                            <div class="chat-name"></div>Budi Santoso</div>
+                            <div class="chat-preview">Oke, besok ketemu ya!</div>
+                        </div>
+                        <div class="chat-time">Kemarin</div>
+                    </div>
+                    
+                    <div class="chat-item">
+                        <div class="avatar"> 
+                            <img src="https://img.icons8.com/color/96/000000/user-groups.png" alt-="Grup">
+                            <span class="group-icon"><i class="fas fa-users"></i></span>
+                        </div>
+                        <div class="chat-info"> 
+                            <div class="chat-info"> 
+                                <div class="chat-name"></div>Kelas 12 IPA"</div>
+                                <div class="chat-preview">Pak Guru: PR untuk besok...</div>
+                            </div>
+                            <div class="chat-time">Kemarin</div>
+                        </div>
+
+                        <div class="chat-item">
+                            <div class="avatar"> 
+                                <img src="https://img.icons8.com/color/96/000000/user.png" alt="Siti">
+                        </div>
+                         <div class="chat-info">
+            <div class="chat-name">Siti Rahayu</div>
+            <div class="chat-preview">Thank you!</div>
+          </div>
+          <div class="chat-time">Senin</div>
+        </div>
+        
+        <div class="chat-item">
+          <div class="avatar">
+            <img src="https://img.icons8.com/color/96/000000/user.png" alt="Doni">
+          </div>
+          <div class="chat-info">
+            <div class="chat-name">Doni Pramono</div>
+            <div class="chat-preview">Siap!</div>
+          </div>
+          <div class="chat-time">Minggu</div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Area Chat Utama -->
+    <main class="chat-main">
+      <!-- Header Chat -->
+      <header class="chat-header">
+        <div class="header-left">
+          <div class="avatar-small">
+            <img src="https://img.icons8.com/color/96/000000/user-female.png" alt="Ika">
+            <span class="online-dot-small"></span>
+          </div>
+          <div class="contact-details">
+            <h1 class="contact-name">Ika Winanti</h1>
+            <span class="contact-status">Online</span>
+          </div>
+        </div>
+        <div class="header-right">
+          <button class="btn-header" title="Telepon">
+            <i class="fas fa-phone"></i>
+          </button>
+          <button class="btn-header" title="Video Call">
+            <i class="fas fa-video"></i>
+          </button>
+          <button class="btn-header" title="Info">
+            <i class="fas fa-info-circle"></i>
+          </button>
+        </div>
+      </header>
+
+      <!-- Area Pesan -->
+      <div class="messages-area">
+        <div class="date-divider">
+            <span>Hari ini</span>
+        </div>
+
+        <!--pesan masuk -->
+        <div class="massage received">
+            <div class="massage-avatar">
+                <img src="https://img.icons8.com//color/48/000000/user-female.png" alt="Ika">
+                </div>
+                <div class="massage-content">
+                    <div class="massage-bubble">
+                        <p>Halo Apa kabar?</p>
+                    </div>
+                    <span class="massage-time">09.30</span>
+                </div>
+                </div>
+
+                <!-- pesen Keluar -->
+                 <div class="massage sent">
+                    <div class="massage-content">
+                        <div class="massage-bubble">
+                            <p>Hi ! Kabar baik nih, kamu gimana?</p>
+                        </div>
+                        <span class="massage-time">09.32</span>
+                    </div>
+                    <span class="massage-status">
+                        <i class="fas fa-check-double"></i>
+                    </div>
+                    </div>
+
+                    <!-- pesan Masuk -->
+                     <div class="message received">
+          <div class="message-avatar">
+            <img src="https://img.icons8.com/color/48/000000/user-female.png" alt="Ika">
+          </div>
+          <div class="message-content">
+            <div class="message-bubble">
+              <p>Baik juga! Lagi ngapain?</p>
+            </div>
+            <span class="message-time">09.33</span>
+          </div>
+        </div>
+
+        <!-- pesan Keluar -->
+         <div class="massage sent">
+            <div class="massage-content">
+                <div class="massage-bubble">
+                    <p>Lagi belajar HTML CSS buat tugas sekolah</p>
+                    </div>
+                    <span class="massage-time">09.35</span>
+                </div>
+                <div class="massage-status>
+                    <i class="fas fa-check-double"></i>
+          </div>
+        </div>
+
+        
+        <!-- pesan Masuk -->
+         <div class="massage received">
+            <div class="massage-avatar">
+                <img src="https://img.icons8.com/color/48/000000/user-female.png" alt="Ika">
+            </div>
+            <div class="massage-content">
+                <div class="massage-bubble">
+                    <p>Okee thank you </p>
+                </div>
+                <span class="massage-time">09.41</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Input Area -->
+      <footer class="input-area">
+        <button class="btn-input" title="Tambah">
+          <i class="fas fa-plus"></i>
+        </button>
+        <button class="btn-input" title="Emoji">
+          <i class="far fa-smile"></i>
+        </button>
+        <div class="text-input-wrapper">
+          <input type="text" placeholder="Ketik pesan..." aria-label="Ketik pesan">
+        </div>
+        <button class="btn-input btn-camera" title="Kamera">
+          <i class="fas fa-camera"></i>
+        </button>
+        <button class="btn-mic" title="Mic">
+          <i class="fas fa-microphone"></i>
+        </button>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
+
+                
+
+
